@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/RodzajPrzesylkiLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:text="Rodzaj przesyłki" />
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" >
+
+        <RadioButton
+            android:id="@+id/PocztowkaRadio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pocztówka" />
+
+        <RadioButton
+            android:id="@+id/ListRadio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="List" />
+
+        <RadioButton
+            android:id="@+id/PaczkaRadio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Paczka" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/SprawdzCeneButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sprawdź cenę" />
+
+    <ImageView
+        android:id="@+id/obrazek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/pocztowka"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <TextView
+        android:id="@+id/CenaOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:text="Cena:" />
+
+    <TextView
+        android:id="@+id/DaneAdresoweLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:layout_marginTop="20dp"
+        android:text="Dane adresowe" />
+
+    <TextView
+        android:id="@+id/UlicaLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ulica z numerem" />
+
+    <EditText
+        android:id="@+id/UlicaInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="" />
+
+    <TextView
+        android:id="@+id/KodPocztowyLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kod pocztowy" />
+
+    <EditText
+        android:id="@+id/KodPocztowyInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="number"
+        android:text="" />
+
+    <TextView
+        android:id="@+id/MiastoLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Miasto" />
+
+    <EditText
+        android:id="@+id/MiastoInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="" />
+
+    <Button
+        android:id="@+id/ZatwierdzButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Zatwierdź" />
+
+</LinearLayout>
